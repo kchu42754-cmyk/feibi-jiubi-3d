@@ -1,0 +1,6 @@
+e2612c5ee09d8186f8264dd4fbb23d18d7166f6bc47be2ee5523fa93b98c28d5  Feibi-Jiubi-Blender-v1.0.0.zip
+910f6aa65e84833303fce3c4b6cf8ee91e80cea6b1dce2b47f2ffe1be3b62e79  Feibi-Jiubi-MMD-v1.0.0.zip
+9380660633a009500252a8e1a063f5052d0c8a9d7bd5c311b4d3e77a358878cf  Feibi-Jiubi-FBX-v1.0.0.zip
+1777826f07e6524a6750df3886bddc11c70b87e822d45a3a7e4baa7369bdee0a  Feibi-Jiubi-GLB-v1.0.0.zip
+eace454c4c7dfcc7be2ce17027a0684276e963618e23de3b87ca7b6704542926  Feibi-Jiubi-Studio-v1.0.0.zip
+46a53209a298449d47c3fda56c9f5c9a126c0333a1e4f0e63b81f2d6accf6f6b  Feibi-Jiubi-Viewer-v1.0.0.zip
