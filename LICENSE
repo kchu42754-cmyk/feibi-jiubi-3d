@@ -1,0 +1,55 @@
+Feibi Jiubi 3D  |  菲比啾比
+https://github.com/kchu42754-cmyk/feibi-jiubi-3d
+
+Separate licenses apply to different parts of this repository and its downloads.
+There is no blanket license for third-party content.
+
+1. Artwork, model assets, animation, documentation and data
+   SPDX-License-Identifier: CC-BY-NC-SA-4.0
+
+   To the extent the project contributors own or may license them, their
+   contributions to the meshes, textures, rigs, weights, shape keys, motions,
+   physics data, previews and documentation are offered under Creative Commons
+   Attribution-NonCommercial-ShareAlike 4.0 International.
+   This covers the contributed artwork and data in Blender, PMX, VMD, FBX, GLB
+   and the offline viewer. It also covers original documentation, CSV and JSON
+   content where copyright or similar rights apply.
+
+   Credit "kchu42754-cmyk / Feibi Jiubi 3D", link to this project and the
+   license, retain relevant notices and indicate changes. The license does
+   not grant commercial use. Share adaptations on the same terms or as
+   otherwise permitted by the license.
+   Full terms in LICENSES/CC-BY-NC-SA-4.0.txt
+   https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+2. Software only
+   SPDX-License-Identifier: GPL-3.0-or-later
+
+   The program code in scripts/, rebuild.py, Python code embedded in Blender
+   projects, and the HTML, JavaScript, CSS and shader code of the offline
+   viewer are free software. You can redistribute and/or modify this code
+   under the terms of the GNU General Public License as published by the
+   Free Software Foundation, either version 3 of the License, or (at your
+   option) any later version.
+   This software is distributed in the hope that it will be useful, but
+   WITHOUT ANY WARRANTY, without even the implied warranty of MERCHANTABILITY
+   or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License
+   for more details.
+   Full terms in LICENSES/GPL-3.0.txt
+   https://www.gnu.org/licenses/gpl-3.0.html
+
+   The software license permits commercial use of the software. It does not
+   grant commercial rights in the character or in the model and media.
+   Using the tools on unrelated work does not put that work under our asset
+   license. Embedded mesh data remains separate from viewer code.
+
+3. Third-party rights
+
+   This is an unofficial fan project. The licenses above do not grant any
+   rights in pre-existing third-party characters, designs, marks, reference
+   material or other third-party expression. No official approval or
+   affiliation is claimed. Obtain any additional permissions your use needs.
+   See NOTICE.md for sources, rights boundaries and contact information.
+
+   The license texts themselves retain their own notices and terms.
+   Nothing here limits rights you already have under applicable law.

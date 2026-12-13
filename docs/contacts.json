@@ -1,0 +1,22 @@
+{
+  "frames": 144,
+  "steps": 4,
+  "contact_frames": {
+    "摆/左小腿": 48,
+    "摆/右小腿": 58
+  },
+  "peak_correction_mm": {
+    "摆/左小腿": 2.277,
+    "摆/右小腿": 2.327
+  },
+  "residual_mm": 0.0234,
+  "closest": [
+    "Hem.08",
+    "右小腿"
+  ],
+  "max_shift_mm": [
+    16.8,
+    36.61
+  ],
+  "solved_to_bone_mm": 0.016446488380085538
+}

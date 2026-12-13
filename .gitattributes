@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.blend binary
+*.fbx binary
+*.pmx binary
+*.png binary
+*.glb binary
+*.vmd binary
+*.mp4 binary
+*.zip binary

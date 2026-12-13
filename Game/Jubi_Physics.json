@@ -1,0 +1,855 @@
+{
+  "model": "Jubi T-pose",
+  "units": "metres",
+  "space": "T-pose model space. X character left, Y up, Z forward. End points denote capsule sphere centres. Convert points to bone-local coordinates in the target rig at bind time.",
+  "timing": {
+    "target_hz": 96,
+    "constraint_iterations": 5
+  },
+  "margin": 0.003,
+  "layers": {
+    "hair": [
+      "limbs",
+      "torso",
+      "hem",
+      "ground"
+    ],
+    "hem": [
+      "limbs",
+      "ground"
+    ]
+  },
+  "capsules": [
+    {
+      "bone": "Chest",
+      "a": [
+        0.0,
+        0.396,
+        -0.0
+      ],
+      "b": [
+        0.0,
+        0.338,
+        -0.0
+      ],
+      "radius": 0.083,
+      "layer": "torso"
+    },
+    {
+      "bone": "Spine",
+      "a": [
+        0.0,
+        0.311,
+        -0.0
+      ],
+      "b": [
+        0.0,
+        0.261,
+        -0.0
+      ],
+      "radius": 0.098,
+      "layer": "torso"
+    },
+    {
+      "bone": "Hips",
+      "a": [
+        0.0,
+        0.246,
+        -0.0
+      ],
+      "b": [
+        0.0,
+        0.209,
+        -0.0
+      ],
+      "radius": 0.113,
+      "layer": "torso"
+    },
+    {
+      "bone": "LeftUpperArm",
+      "a": [
+        0.0632648,
+        0.4210001,
+        0.0
+      ],
+      "b": [
+        0.1541778,
+        0.4210001,
+        -0.0
+      ],
+      "radius": 0.04,
+      "layer": "limbs"
+    },
+    {
+      "bone": "LeftLowerArm",
+      "a": [
+        0.1583102,
+        0.4210001,
+        0.0
+      ],
+      "b": [
+        0.2903821,
+        0.4210001,
+        -0.0
+      ],
+      "radius": 0.044,
+      "layer": "limbs"
+    },
+    {
+      "bone": "LeftHand",
+      "a": [
+        0.2990316,
+        0.421,
+        0.0
+      ],
+      "b": [
+        0.331707,
+        0.4210001,
+        -0.0
+      ],
+      "radius": 0.038,
+      "layer": "limbs"
+    },
+    {
+      "bone": "LeftUpperLeg",
+      "a": [
+        0.063,
+        0.211,
+        -0.0
+      ],
+      "b": [
+        0.062,
+        0.124,
+        0.007
+      ],
+      "radius": 0.052000000000000005,
+      "layer": "limbs"
+    },
+    {
+      "bone": "LeftLowerLeg",
+      "a": [
+        0.062,
+        0.124,
+        0.019
+      ],
+      "b": [
+        0.06106,
+        0.04692,
+        0.00396
+      ],
+      "radius": 0.051000000000000004,
+      "layer": "limbs"
+    },
+    {
+      "bone": "LeftFoot",
+      "a": [
+        0.061,
+        0.0393,
+        0.0135
+      ],
+      "b": [
+        0.061,
+        0.0249,
+        0.0695
+      ],
+      "radius": 0.046,
+      "layer": "limbs"
+    },
+    {
+      "bone": "RightUpperArm",
+      "a": [
+        -0.0632648,
+        0.4210001,
+        0.0
+      ],
+      "b": [
+        -0.1541778,
+        0.4210001,
+        -0.0
+      ],
+      "radius": 0.04,
+      "layer": "limbs"
+    },
+    {
+      "bone": "RightLowerArm",
+      "a": [
+        -0.1583102,
+        0.4210001,
+        0.0
+      ],
+      "b": [
+        -0.2903821,
+        0.4210001,
+        -0.0
+      ],
+      "radius": 0.044,
+      "layer": "limbs"
+    },
+    {
+      "bone": "RightHand",
+      "a": [
+        -0.2990316,
+        0.421,
+        0.0
+      ],
+      "b": [
+        -0.331707,
+        0.4210001,
+        -0.0
+      ],
+      "radius": 0.038,
+      "layer": "limbs"
+    },
+    {
+      "bone": "RightUpperLeg",
+      "a": [
+        -0.063,
+        0.211,
+        -0.0
+      ],
+      "b": [
+        -0.062,
+        0.124,
+        0.007
+      ],
+      "radius": 0.052000000000000005,
+      "layer": "limbs"
+    },
+    {
+      "bone": "RightLowerLeg",
+      "a": [
+        -0.062,
+        0.124,
+        0.019
+      ],
+      "b": [
+        -0.06106,
+        0.04692,
+        0.00396
+      ],
+      "radius": 0.051000000000000004,
+      "layer": "limbs"
+    },
+    {
+      "bone": "RightFoot",
+      "a": [
+        -0.061,
+        0.0393,
+        0.0135
+      ],
+      "b": [
+        -0.061,
+        0.0249,
+        0.0695
+      ],
+      "radius": 0.046,
+      "layer": "limbs"
+    }
+  ],
+  "chains": [
+    {
+      "group": "hair",
+      "segments": [
+        {
+          "bone": "Hair_Outer1_R",
+          "parent": "Head",
+          "head": [
+            -0.285,
+            0.5700001,
+            -0.07
+          ],
+          "tail": [
+            -0.285,
+            0.376,
+            -0.081
+          ],
+          "contact_radius": 0.039,
+          "stiffness_s2": 150,
+          "drag_s": 10.3,
+          "effective_gravity": 1.7,
+          "swing_degrees": 24
+        },
+        {
+          "bone": "Hair_Outer2_R",
+          "parent": "Hair_Outer1_R",
+          "head": [
+            -0.285,
+            0.376,
+            -0.081
+          ],
+          "tail": [
+            -0.285,
+            0.285,
+            -0.1
+          ],
+          "contact_radius": 0.03,
+          "stiffness_s2": 168,
+          "drag_s": 10.3,
+          "effective_gravity": 1.7,
+          "swing_degrees": 24
+        },
+        {
+          "bone": "Hair_Outer3_R",
+          "parent": "Hair_Outer2_R",
+          "head": [
+            -0.285,
+            0.285,
+            -0.1
+          ],
+          "tail": [
+            -0.285,
+            0.213,
+            -0.115
+          ],
+          "contact_radius": 0.029,
+          "stiffness_s2": 178,
+          "drag_s": 10.3,
+          "effective_gravity": 1.7,
+          "swing_degrees": 28
+        }
+      ]
+    },
+    {
+      "group": "hair",
+      "segments": [
+        {
+          "bone": "Hair_Inner1_R",
+          "parent": "Head",
+          "head": [
+            -0.151,
+            0.5700001,
+            -0.17
+          ],
+          "tail": [
+            -0.151,
+            0.376,
+            -0.181
+          ],
+          "contact_radius": 0.055,
+          "stiffness_s2": 150,
+          "drag_s": 10.3,
+          "effective_gravity": 1.7,
+          "swing_degrees": 24
+        },
+        {
+          "bone": "Hair_Inner2_R",
+          "parent": "Hair_Inner1_R",
+          "head": [
+            -0.151,
+            0.376,
+            -0.181
+          ],
+          "tail": [
+            -0.151,
+            0.285,
+            -0.2
+          ],
+          "contact_radius": 0.058,
+          "stiffness_s2": 168,
+          "drag_s": 10.3,
+          "effective_gravity": 1.7,
+          "swing_degrees": 24
+        },
+        {
+          "bone": "Hair_Inner3_R",
+          "parent": "Hair_Inner2_R",
+          "head": [
+            -0.151,
+            0.285,
+            -0.2
+          ],
+          "tail": [
+            -0.151,
+            0.213,
+            -0.215
+          ],
+          "contact_radius": 0.053,
+          "stiffness_s2": 178,
+          "drag_s": 10.3,
+          "effective_gravity": 1.7,
+          "swing_degrees": 28
+        }
+      ]
+    },
+    {
+      "group": "hair",
+      "segments": [
+        {
+          "bone": "Hair_A",
+          "parent": "Head",
+          "head": [
+            0.0,
+            0.5700001,
+            -0.17
+          ],
+          "tail": [
+            0.0,
+            0.376,
+            -0.181
+          ],
+          "contact_radius": 0.069,
+          "stiffness_s2": 150,
+          "drag_s": 10.3,
+          "effective_gravity": 1.7,
+          "swing_degrees": 24
+        },
+        {
+          "bone": "Hair_B",
+          "parent": "Hair_A",
+          "head": [
+            0.0,
+            0.376,
+            -0.181
+          ],
+          "tail": [
+            0.0,
+            0.28472,
+            -0.20004
+          ],
+          "contact_radius": 0.073,
+          "stiffness_s2": 168,
+          "drag_s": 10.3,
+          "effective_gravity": 1.7,
+          "swing_degrees": 24
+        },
+        {
+          "bone": "Hair_Tip",
+          "parent": "Hair_B",
+          "head": [
+            0.0,
+            0.28472,
+            -0.20004
+          ],
+          "tail": [
+            0.0,
+            0.213,
+            -0.215
+          ],
+          "contact_radius": 0.068,
+          "stiffness_s2": 178,
+          "drag_s": 10.3,
+          "effective_gravity": 1.7,
+          "swing_degrees": 28
+        }
+      ]
+    },
+    {
+      "group": "hair",
+      "segments": [
+        {
+          "bone": "Hair_Inner1_L",
+          "parent": "Head",
+          "head": [
+            0.151,
+            0.5700001,
+            -0.17
+          ],
+          "tail": [
+            0.151,
+            0.376,
+            -0.181
+          ],
+          "contact_radius": 0.055,
+          "stiffness_s2": 150,
+          "drag_s": 10.3,
+          "effective_gravity": 1.7,
+          "swing_degrees": 24
+        },
+        {
+          "bone": "Hair_Inner2_L",
+          "parent": "Hair_Inner1_L",
+          "head": [
+            0.151,
+            0.376,
+            -0.181
+          ],
+          "tail": [
+            0.151,
+            0.285,
+            -0.2
+          ],
+          "contact_radius": 0.058,
+          "stiffness_s2": 168,
+          "drag_s": 10.3,
+          "effective_gravity": 1.7,
+          "swing_degrees": 24
+        },
+        {
+          "bone": "Hair_Inner3_L",
+          "parent": "Hair_Inner2_L",
+          "head": [
+            0.151,
+            0.285,
+            -0.2
+          ],
+          "tail": [
+            0.151,
+            0.213,
+            -0.215
+          ],
+          "contact_radius": 0.053,
+          "stiffness_s2": 178,
+          "drag_s": 10.3,
+          "effective_gravity": 1.7,
+          "swing_degrees": 28
+        }
+      ]
+    },
+    {
+      "group": "hair",
+      "segments": [
+        {
+          "bone": "Hair_Outer1_L",
+          "parent": "Head",
+          "head": [
+            0.285,
+            0.5700001,
+            -0.07
+          ],
+          "tail": [
+            0.285,
+            0.376,
+            -0.081
+          ],
+          "contact_radius": 0.039,
+          "stiffness_s2": 150,
+          "drag_s": 10.3,
+          "effective_gravity": 1.7,
+          "swing_degrees": 24
+        },
+        {
+          "bone": "Hair_Outer2_L",
+          "parent": "Hair_Outer1_L",
+          "head": [
+            0.285,
+            0.376,
+            -0.081
+          ],
+          "tail": [
+            0.285,
+            0.285,
+            -0.1
+          ],
+          "contact_radius": 0.03,
+          "stiffness_s2": 168,
+          "drag_s": 10.3,
+          "effective_gravity": 1.7,
+          "swing_degrees": 24
+        },
+        {
+          "bone": "Hair_Outer3_L",
+          "parent": "Hair_Outer2_L",
+          "head": [
+            0.285,
+            0.285,
+            -0.1
+          ],
+          "tail": [
+            0.285,
+            0.213,
+            -0.115
+          ],
+          "contact_radius": 0.029,
+          "stiffness_s2": 178,
+          "drag_s": 10.3,
+          "effective_gravity": 1.7,
+          "swing_degrees": 28
+        }
+      ]
+    },
+    {
+      "group": "hem",
+      "segments": [
+        {
+          "bone": "Hem_01",
+          "parent": "Hem",
+          "head": [
+            0.0,
+            0.248,
+            0.095
+          ],
+          "tail": [
+            0.0,
+            0.159,
+            0.122
+          ],
+          "contact_radius": 0.016,
+          "stiffness_s2": 310,
+          "drag_s": 14.2,
+          "effective_gravity": 1.1,
+          "swing_degrees": 32
+        }
+      ]
+    },
+    {
+      "group": "hem",
+      "segments": [
+        {
+          "bone": "Hem_02",
+          "parent": "Hem",
+          "head": [
+            0.0763675,
+            0.248,
+            0.0671751
+          ],
+          "tail": [
+            0.1046518,
+            0.159,
+            0.086267
+          ],
+          "contact_radius": 0.016,
+          "stiffness_s2": 310,
+          "drag_s": 14.2,
+          "effective_gravity": 1.1,
+          "swing_degrees": 32
+        }
+      ]
+    },
+    {
+      "group": "hem",
+      "segments": [
+        {
+          "bone": "Hem_03",
+          "parent": "Hem",
+          "head": [
+            0.108,
+            0.248,
+            0.0
+          ],
+          "tail": [
+            0.148,
+            0.159,
+            0.0
+          ],
+          "contact_radius": 0.016,
+          "stiffness_s2": 310,
+          "drag_s": 14.2,
+          "effective_gravity": 1.1,
+          "swing_degrees": 32
+        }
+      ]
+    },
+    {
+      "group": "hem",
+      "segments": [
+        {
+          "bone": "Hem_04",
+          "parent": "Hem",
+          "head": [
+            0.0763675,
+            0.248,
+            -0.0671751
+          ],
+          "tail": [
+            0.1046518,
+            0.159,
+            -0.086267
+          ],
+          "contact_radius": 0.016,
+          "stiffness_s2": 310,
+          "drag_s": 14.2,
+          "effective_gravity": 1.1,
+          "swing_degrees": 32
+        }
+      ]
+    },
+    {
+      "group": "hem",
+      "segments": [
+        {
+          "bone": "Hem_05",
+          "parent": "Hem",
+          "head": [
+            0.0,
+            0.248,
+            -0.095
+          ],
+          "tail": [
+            0.0,
+            0.159,
+            -0.122
+          ],
+          "contact_radius": 0.016,
+          "stiffness_s2": 310,
+          "drag_s": 14.2,
+          "effective_gravity": 1.1,
+          "swing_degrees": 32
+        }
+      ]
+    },
+    {
+      "group": "hem",
+      "segments": [
+        {
+          "bone": "Hem_06",
+          "parent": "Hem",
+          "head": [
+            -0.0763675,
+            0.248,
+            -0.0671751
+          ],
+          "tail": [
+            -0.1046518,
+            0.159,
+            -0.086267
+          ],
+          "contact_radius": 0.016,
+          "stiffness_s2": 310,
+          "drag_s": 14.2,
+          "effective_gravity": 1.1,
+          "swing_degrees": 32
+        }
+      ]
+    },
+    {
+      "group": "hem",
+      "segments": [
+        {
+          "bone": "Hem_07",
+          "parent": "Hem",
+          "head": [
+            -0.108,
+            0.248,
+            -0.0
+          ],
+          "tail": [
+            -0.148,
+            0.159,
+            -0.0
+          ],
+          "contact_radius": 0.016,
+          "stiffness_s2": 310,
+          "drag_s": 14.2,
+          "effective_gravity": 1.1,
+          "swing_degrees": 32
+        }
+      ]
+    },
+    {
+      "group": "hem",
+      "segments": [
+        {
+          "bone": "Hem_08",
+          "parent": "Hem",
+          "head": [
+            -0.0763675,
+            0.248,
+            0.0671751
+          ],
+          "tail": [
+            -0.1046518,
+            0.159,
+            0.086267
+          ],
+          "contact_radius": 0.016,
+          "stiffness_s2": 310,
+          "drag_s": 14.2,
+          "effective_gravity": 1.1,
+          "swing_degrees": 32
+        }
+      ]
+    }
+  ],
+  "neighbour_pairs": [
+    [
+      "Hair_Outer1_R",
+      "Hair_Inner1_R",
+      0.02
+    ],
+    [
+      "Hair_Outer2_R",
+      "Hair_Inner2_R",
+      0.02
+    ],
+    [
+      "Hair_Outer3_R",
+      "Hair_Inner3_R",
+      0.02
+    ],
+    [
+      "Hair_Inner1_R",
+      "Hair_A",
+      0.02
+    ],
+    [
+      "Hair_Inner2_R",
+      "Hair_B",
+      0.02
+    ],
+    [
+      "Hair_Inner3_R",
+      "Hair_Tip",
+      0.02
+    ],
+    [
+      "Hair_A",
+      "Hair_Inner1_L",
+      0.02
+    ],
+    [
+      "Hair_B",
+      "Hair_Inner2_L",
+      0.02
+    ],
+    [
+      "Hair_Tip",
+      "Hair_Inner3_L",
+      0.02
+    ],
+    [
+      "Hair_Inner1_L",
+      "Hair_Outer1_L",
+      0.02
+    ],
+    [
+      "Hair_Inner2_L",
+      "Hair_Outer2_L",
+      0.02
+    ],
+    [
+      "Hair_Inner3_L",
+      "Hair_Outer3_L",
+      0.02
+    ],
+    [
+      "Hem_01",
+      "Hem_02",
+      0.013
+    ],
+    [
+      "Hem_02",
+      "Hem_03",
+      0.013
+    ],
+    [
+      "Hem_03",
+      "Hem_04",
+      0.013
+    ],
+    [
+      "Hem_04",
+      "Hem_05",
+      0.013
+    ],
+    [
+      "Hem_05",
+      "Hem_06",
+      0.013
+    ],
+    [
+      "Hem_06",
+      "Hem_07",
+      0.013
+    ],
+    [
+      "Hem_07",
+      "Hem_08",
+      0.013
+    ],
+    [
+      "Hem_08",
+      "Hem_01",
+      0.013
+    ]
+  ]
+}
